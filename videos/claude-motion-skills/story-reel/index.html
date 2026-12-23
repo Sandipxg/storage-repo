@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>story-reel: sample outputs</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#16181d;--dim:#5c6370}
+@media(prefers-color-scheme:dark){:root{--bg:#111317;--ink:#f0f1f4;--dim:#a2a9b6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:48px 20px 80px}h1{font-size:32px;line-height:1.2;margin:0 0 8px}header p,p{color:var(--dim);margin:0}
+.g{display:grid;gap:36px 24px;margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));align-items:start}
+figure{margin:0;scroll-margin-top:20px}video{display:block;width:100%;border-radius:10px;background:#000;object-fit:contain}
+h2{font-size:18px;margin:12px 0 0}h2 span{font-weight:400;color:var(--dim)}
+a{color:inherit}
+</style></head><body><main>
+<header><h1>Sample outputs</h1><p>Four videos made with the story-reel skill, one for each type. All are tall, for reels and shorts.</p></header>
+<div class="g"><figure id="true-story"><video controls playsinline preload="none" poster="true-story.jpg" style="aspect-ratio:9/16" src="true-story.mp4" aria-label="True story sample"></video><figcaption><h2>True story <span>58 s</span></h2><p>A real event, told in under a minute. A runner starts a marathon in 1912 and finishes it in 1967.</p></figcaption></figure>
+<figure id="thriller"><video controls playsinline preload="none" poster="thriller.jpg" style="aspect-ratio:9/16" src="thriller.mp4" aria-label="Thriller sample"></video><figcaption><h2>Thriller <span>50 s</span></h2><p>A short scary story with a twist. Every night at 2:17 his phone rings, and the caller is his own number. In Hindi, with Roman captions.</p></figcaption></figure>
+<figure id="fable"><video controls playsinline preload="none" poster="fable.jpg" style="aspect-ratio:9/16" src="fable.mp4" aria-label="Fable sample"></video><figcaption><h2>Fable <span>45 s</span></h2><p>A small, warm story with a meaning. A little robot waters a plant for 900 days. The plant is plastic.</p></figcaption></figure>
+<figure id="remake"><video controls playsinline preload="none" poster="remake.jpg" style="aspect-ratio:9/16" src="remake.mp4" aria-label="Remake a reel sample"></video><figcaption><h2>Remake a reel <span>52 s</span></h2><p>A practice copy of <a href="https://www.instagram.com/reel/DhPMlBZolt8/">this reel</a>, in Hinglish, rebuilt from measurements. Its script and design belong to its creator.</p></figcaption></figure></div>
+</main><script>
+const V=[...document.querySelectorAll('video')];V.forEach(v=>v.addEventListener('play',()=>V.forEach(o=>o!==v&&o.pause())));
+</script></body></html>
