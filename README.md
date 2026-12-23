@@ -15,7 +15,16 @@ videos/skills/<skill-slug>/
   poster.jpg    still frame shown before playback
 ```
 
-Each skill video is a 25-second AiStack intro made with that skill. Music credits:
+Samples for the `claude-motion-skills` repo:
+
+```
+videos/claude-motion-skills/<skill>/
+  index.html    page that plays all the samples
+  <type>.mp4    1080p with sound
+  <type>.jpg    still frame shown before playback
+```
+
+Each video in `videos/skills` is a 25-second AiStack intro made with that skill. Music credits:
 
 - `brag-launch-video`: Music: Sascha Ende, ende.app (CC BY 4.0)
 - `stickman-video-director`: Music: "Getting it Done" by Kevin MacLeod (incompetech.com), CC BY 4.0
